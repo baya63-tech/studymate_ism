@@ -20,3 +20,6 @@ Ajoutez des matières, créez des tâches avec priorité et deadline, et suivez 
 ## Lancer le projet
 flutter pub get
 flutter run
+
+## Télécharger l'APK
+[Télécharger l'APK](https://drive.google.com/file/d/1CsDK-nYJPUoQhbumbV1T1_JVQvF9myd6/view?usp=drive_link)
