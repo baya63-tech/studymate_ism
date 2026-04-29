@@ -1,16 +1,22 @@
-# studymate_ism
+# StudyMate ISM
 
-A new Flutter project.
+Gestionnaire de révisions pour étudiants - ISM Sfax
 
-## Getting Started
+## Description
+Application Flutter pour gérer les séances de révision.
+Ajoutez des matières, créez des tâches avec priorité et deadline, et suivez votre progression.
 
-This project is a starting point for a Flutter application.
+## Fonctionnalités
+- Voir la liste des matières et la progression globale
+- Ajouter une révision (matière, sujet, date, priorité)
+- Consulter le détail d'une matière et cocher les révisions terminées
+- Paramètres : nom étudiant et thème clair/sombre
 
-A few resources to get you started if this is your first Flutter project:
+## Technologies
+- Flutter / Dart
+- SQLite (sqflite)
+- SharedPreferences
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Lancer le projet
+flutter pub get
+flutter run
